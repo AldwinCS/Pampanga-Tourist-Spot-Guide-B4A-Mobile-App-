@@ -1,0 +1,185 @@
+﻿Build1=Default,b4a.example
+File1=addons.png
+File10=layAddOnsOGR.bal
+File11=layAddOnsPLP.bal
+File12=layAddOnsSMP.bal
+File13=layAddOnsVAR.bal
+File14=layCC.bal
+File15=layCCbn.bal
+File16=layCheckout.bal
+File17=layMCDO.bal
+File18=layMCDObn.bal
+File19=layOGR.bal
+File2=cabalen.png
+File20=layOGRbn.bal
+File21=layOrderDetails.bal
+File22=Layout.bal
+File23=layPage2.bal
+File24=layPLP.bal
+File25=layPLPbn.bal
+File26=laySMP.bal
+File27=laySMPbn.bal
+File28=layVAR.bal
+File29=layVARbn.bal
+File3=ccbn.png
+File30=mcdo.png
+File31=mcdobn.png
+File32=odfinal.png
+File33=ogrbn.png
+File34=orchid.png
+File35=orchidbn.png
+File36=orderconfirmation.png
+File37=orderdetails.png
+File38=orderdetailshaha.png
+File39=paseo.png
+File4=checkoutfinaltalaga.png
+File40=plpbn.png
+File41=sampernandu.png
+File42=ScrollView.bal
+File43=smp.png
+File44=smpbn.png
+File45=svOrderDetails.bal
+File46=vaf.png
+File47=vafbn.png
+File5=checkouthaha.png
+File6=homepage.png
+File7=layAddOns.bal
+File8=layAddOnsCC.bal
+File9=layAddOnsMCDO.bal
+FileGroup1=Default Group
+FileGroup10=Default Group
+FileGroup11=Default Group
+FileGroup12=Default Group
+FileGroup13=Default Group
+FileGroup14=Default Group
+FileGroup15=Default Group
+FileGroup16=Default Group
+FileGroup17=Default Group
+FileGroup18=Default Group
+FileGroup19=Default Group
+FileGroup2=Default Group
+FileGroup20=Default Group
+FileGroup21=Default Group
+FileGroup22=Default Group
+FileGroup23=Default Group
+FileGroup24=Default Group
+FileGroup25=Default Group
+FileGroup26=Default Group
+FileGroup27=Default Group
+FileGroup28=Default Group
+FileGroup29=Default Group
+FileGroup3=Default Group
+FileGroup30=Default Group
+FileGroup31=Default Group
+FileGroup32=Default Group
+FileGroup33=Default Group
+FileGroup34=Default Group
+FileGroup35=Default Group
+FileGroup36=Default Group
+FileGroup37=Default Group
+FileGroup38=Default Group
+FileGroup39=Default Group
+FileGroup4=Default Group
+FileGroup40=Default Group
+FileGroup41=Default Group
+FileGroup42=Default Group
+FileGroup43=Default Group
+FileGroup44=Default Group
+FileGroup45=Default Group
+FileGroup46=Default Group
+FileGroup47=Default Group
+FileGroup5=Default Group
+FileGroup6=Default Group
+FileGroup7=Default Group
+FileGroup8=Default Group
+FileGroup9=Default Group
+Group=Default Group
+Library1=core
+Library2=xui
+ManifestCode='This code will be applied to the manifest file during compilation.~\n~'You do not need to modify it in most cases.~\n~'See this link for for more information: https://www.b4x.com/forum/showthread.php?p=78136~\n~AddManifestText(~\n~<uses-sdk android:minSdkVersion="21" android:targetSdkVersion="33"/>~\n~<supports-screens android:largeScreens="true" ~\n~    android:normalScreens="true" ~\n~    android:smallScreens="true" ~\n~    android:anyDensity="true"/>)~\n~SetApplicationAttribute(android:icon, "@drawable/icon")~\n~SetApplicationAttribute(android:label, "$LABEL$")~\n~CreateResourceFromFile(Macro, Themes.LightTheme)~\n~'End of default text.~\n~
+Module1=addOnsCC
+Module10=BookNowPLP
+Module11=BookNowSMP
+Module12=BookNowVAR
+Module13=CasaCabalen
+Module14=Checkout
+Module15=Mcdo
+Module16=Menu
+Module17=OrchidGarden
+Module18=OrderConfirmation
+Module19=PaseoLasPalmas
+Module2=addOnsMCDO
+Module20=SmPampanga
+Module21=Starter
+Module22=VillaAlfredo
+Module3=addOnsOGR
+Module4=addOnsPLP
+Module5=addOnsSMP
+Module6=addOnsVAR
+Module7=BookNowCC
+Module8=BookNowMCDO
+Module9=BookNowOGR
+NumberOfFiles=47
+NumberOfLibraries=2
+NumberOfModules=22
+Version=12.8
+@EndOfDesignText@
+#Region  Project Attributes 
+	#ApplicationLabel: Keti, Sampernandu
+	#VersionCode: 1
+	#VersionName: 
+	'SupportedOrientations possible values: unspecified, landscape or portrait.
+	#SupportedOrientations: portrait
+	#CanInstallToExternalStorage: False
+#End Region
+
+#Region  Activity Attributes 
+	#FullScreen: False
+	#IncludeTitle: False
+#End Region
+
+Sub Process_Globals
+	'These global variables will be declared once when the application starts.
+	'These variables can be accessed from all modules.
+	Private xui As XUI
+	
+	Dim PackageType  As String
+	Dim PackagePrice As Int
+	
+	
+	
+	Dim nameOD As String
+	Dim packageOD As String
+	Dim dateOD As String
+	Dim paymentOD As String
+	Dim changeOD As String
+	Dim priceOD As Int
+	Dim CalDiscountedPrice As Int
+	
+	
+	
+
+End Sub
+
+Sub Globals
+	'These global variables will be redeclared each time the activity is created.
+	Private btnStart As Button
+End Sub
+
+Sub Activity_Create(FirstTime As Boolean)
+	Activity.LoadLayout("Layout")
+End Sub
+
+Sub Activity_Resume
+
+End Sub
+
+Sub Activity_Pause (UserClosed As Boolean)
+
+End Sub
+
+
+
+Private Sub btnStart_Click
+	StartActivity(Menu)
+End Sub
